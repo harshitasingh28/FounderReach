@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Design tokens: warm off-white, deep navy text, soft indigo accent. */
+:root {
+  --background: #faf8f4;
+  --foreground: #14193a;
+  --card: #ffffff;
+  --muted: #f1eee7;
+  --muted-foreground: #5d6382;
+  --border: #e6e1d6;
+  --primary: #5b4fd6;
+  --primary-foreground: #ffffff;
+  --primary-soft: #ecebfb;
+  --warning-bg: #fff4dc;
+  --warning-fg: #7a4b00;
+  --warning-border: #f0d9a0;
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
